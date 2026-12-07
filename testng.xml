@@ -1,0 +1,22 @@
+<suite name="OrangeHRM Suite" parallel="tests" thread-count="3">
+    <listeners>
+        <listener class-name="com.orangehrm.automation.utils.RetryListener"/>
+    </listeners>
+    <test name="Login Tests">
+        <classes>
+            <class name="com.orangehrm.automation.tests.LoginTest"/>
+        </classes>
+    </test>
+    <test name="PIM Tests">
+        <classes>
+            <class name="com.orangehrm.automation.tests.EmployeeSearchTest"/>
+            <class name="com.orangehrm.automation.tests.AddEmployeeTest"/>
+        </classes>
+    </test>
+    <test name="Admin and UI Tests">
+        <classes>
+            <class name="com.orangehrm.automation.tests.AdminUserTest"/>
+            <class name="com.orangehrm.automation.tests.UiTest"/>
+        </classes>
+    </test>
+</suite>
